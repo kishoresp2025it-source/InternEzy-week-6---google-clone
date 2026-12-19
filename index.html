@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Google Clone</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <a href="https://mail.google.com/">Gmail</a>
+
+        <a href="https://images.google.com/">Images</a>
+
+        <button class="theme-btn" id="themeToggle">☀️</button>
+
+        <div class="apps">⠿</div>
+
+        <div class="profile">K</div>
+
+    </header>
+
+
+    <!-- MAIN SECTION -->
+
+    <main>
+
+        <!-- GOOGLE LOGO -->
+
+        <h1 class="logo">
+            <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
+        </h1>
+
+
+        <!-- DATE AND TIME -->
+
+        <div id="datetime"></div>
+
+
+        <!-- SEARCH FORM -->
+
+        <form action="https://www.google.com/search"
+              method="GET"
+              class="search-form"
+              id="searchForm">
+
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="search"
+                    name="q"
+                    id="searchInput"
+                    placeholder="Search Google or type a URL"
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="button" id="voiceSearch" title="Voice Search">
+                    🎙️
+                </button>
+
+                <button type="submit" title="Search">
+                    🔍
+                </button>
+
+            </div>
+
+            <!-- SEARCH SUGGESTIONS -->
+
+            <div id="suggestions" class="suggestions"></div>
+
+        </form>
+
+
+        <!-- SHORTCUTS -->
+
+        <section class="shortcuts" id="shortcuts">
+
+            <a href="https://meet.google.com/" class="shortcut">
+                <div class="icon">📹</div>
+                <p>Meet</p>
+            </a>
+
+            <a href="https://github.com/" class="shortcut">
+                <div class="icon">●</div>
+                <p>GitHub</p>
+            </a>
+
+            <a href="https://classroom.google.com/" class="shortcut">
+                <div class="icon">📚</div>
+                <p>Classroom</p>
+            </a>
+
+            <a href="https://firebase.google.com/" class="shortcut">
+                <div class="icon">🔥</div>
+                <p>Firebase</p>
+            </a>
+
+            <a href="https://react.dev/" class="shortcut">
+                <div class="icon">⚛</div>
+                <p>React</p>
+            </a>
+
+            <a href="https://www.facebook.com/" class="shortcut">
+                <div class="icon">f</div>
+                <p>Facebook</p>
+            </a>
+
+            <a href="#" class="shortcut" id="addShortcut">
+                <div class="icon">+</div>
+                <p>Add shortcut</p>
+            </a>
+
+        </section>
+
+
+        <!-- RECENT SEARCHES -->
+
+        <section class="history">
+
+            <h3>Recent Searches</h3>
+
+            <ul id="recentSearches"></ul>
+
+            <button id="clearHistory">
+                Clear History
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- CUSTOMIZE BUTTON -->
+
+    <div class="bottom-buttons">
+
+        <button class="customize" id="wallpaperButton">
+            🖼 Change Wallpaper
+        </button>
+
+    </div>
+
+
+    <input
+        type="file"
+        id="wallpaperInput"
+        accept="image/*"
+        hidden
+    >
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
